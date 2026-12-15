@@ -1,0 +1,265 @@
+/* Category management panels */
+
+.category-panel {
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 24px;
+    box-shadow: 0 5px 20px #00000005;
+}
+
+.category-panel h2 {
+    font-size: 20px;
+    letter-spacing: -0.4px;
+    margin: 0;
+}
+
+.category-description {
+    font-size: 13px;
+    color: #64748b;
+    margin: 5px 0 18px;
+}
+
+/* Add category form */
+
+.add-category-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.add-category-form input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #dce5df;
+    border-radius: 10px;
+    padding: 13px 15px;
+}
+
+.add-category-btn {
+    background: #146c52;
+    color: #ffffff;
+    padding: 13px 20px;
+    border-radius: 10px;
+    border: none;
+    white-space: nowrap;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-category-btn:hover {
+    background: #104d3b;
+}
+
+/* Existing categories heading */
+
+.category-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.category-count {
+    background: #e2f1e9;
+    color: #146c52;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Category table */
+
+.category-table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+}
+
+.category-table th {
+    background: #f8faf9;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    padding: 15px;
+}
+
+.category-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e5eae7;
+    vertical-align: middle;
+}
+
+.category-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Category colors and name inputs */
+
+.category-edit-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.category-edit-form input[type="text"] {
+    width: 100%;
+    min-width: 100px;
+    max-width: 260px;
+    background: #ffffff;
+    border: 1px solid #e2e8e4;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #172b24;
+}
+
+.category-dot {
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.category-dot.category-0 {
+    background: #22c55e;
+}
+
+.category-dot.category-1 {
+    background: #eab308;
+}
+
+.category-dot.category-2 {
+    background: #3b82f6;
+}
+
+.category-dot.category-3 {
+    background: #8b5cf6;
+}
+
+.category-dot.category-4 {
+    background: #ec4899;
+}
+
+.category-dot.category-5 {
+    background: #64748b;
+}
+
+/* Transaction count */
+
+.transaction-count {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Action buttons */
+
+.category-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.category-actions form {
+    margin: 0;
+}
+
+.update-category-btn {
+    background: #e8f3ee;
+    color: #146c52;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.update-category-btn:hover {
+    background: #d2e8dc;
+}
+
+.delete-category-btn {
+    background: #fef2f2;
+    color: #dc2626;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-category-btn:hover {
+    background: #fee2e2;
+}
+
+.in-use-badge {
+    background: #f1f5f9;
+    color: #64748b;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.category-note {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.empty-categories {
+    text-align: center;
+    color: #64748b;
+}
+
+/* Status messages */
+
+.category-alert {
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.category-alert.success {
+    background: #e2f1e9;
+    color: #146c52;
+    border: 1px solid #cce5d6;
+}
+
+.category-alert.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .category-panel {
+        padding: 18px;
+    }
+
+    .add-category-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .add-category-form input,
+    .add-category-btn {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,251 @@
+/* Budget management layout */
+
+.budget-management-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 25px;
+    align-items: start;
+}
+
+/* Current budget card */
+
+.current-budget-card {
+    background: linear-gradient(
+        145deg,
+        #104d3b,
+        #146c52
+    );
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px #104d3b18;
+}
+
+.current-budget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.current-budget-header span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #c7ecdc;
+}
+
+.budget-symbol {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.current-budget-card h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 30px 0;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+}
+
+.budget-card-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.current-budget-card p {
+    font-size: 13px;
+    color: #c7ecdc;
+    line-height: 1.7;
+    margin-top: 18px;
+}
+
+/* Budget form card */
+
+.update-budget-card {
+    background: #ffffff;
+    border: 1px solid #dce5df;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 20px #00000005;
+}
+
+.update-budget-card h2 {
+    margin: 0;
+    font-size: 23px;
+    letter-spacing: -0.5px;
+}
+
+.budget-description {
+    color: #64748b;
+    font-size: 14px;
+    margin: 7px 0 25px;
+}
+
+.budget-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.budget-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Currency input */
+
+.currency-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dce5df;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.currency-input:focus-within {
+    border-color: #146c52;
+    box-shadow: 0 0 0 3px #146c521a;
+}
+
+.currency-input span {
+    color: #146c52;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.currency-input input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    padding: 8px 0;
+    outline: none;
+    font-size: 25px;
+    font-weight: 700;
+    color: #172b24;
+    background: transparent;
+    box-shadow: none;
+}
+
+.currency-input input:focus {
+    box-shadow: none;
+}
+
+.input-help {
+    color: #64748b;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Form buttons */
+
+.budget-form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.save-budget-btn {
+    width: 100%;
+    background: #146c52;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.save-budget-btn:hover {
+    background: #104d3b;
+}
+
+.cancel-budget-btn {
+    display: block;
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+    padding: 8px;
+}
+
+/* Information card */
+
+.budget-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #e2f1e9;
+    border: 1px solid #cce5d6;
+    border-radius: 14px;
+    padding: 22px;
+    margin-top: 24px;
+}
+
+.information-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #146c52;
+    color: white;
+    font-weight: 700;
+}
+
+.budget-information h3 {
+    margin: 0;
+    color: #104d3b;
+    font-size: 15px;
+}
+
+.budget-information p {
+    color: #4f6b5e;
+    font-size: 13px;
+    margin: 6px 0 0;
+    line-height: 1.6;
+}
+
+/* Validation errors */
+
+.budget-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 950px) {
+
+    .budget-management-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .current-budget-card,
+    .update-budget-card {
+        padding: 22px;
+    }
+
+    .currency-input input {
+        font-size: 21px;
+    }
+
+}
